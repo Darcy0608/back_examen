@@ -9,6 +9,8 @@ class Ejemplar extends Model
 {
     use HasFactory;
 
+    protected $table = 'ejemplares';
+    
     protected $fillable = [
         'codigo',
         'localizacion',

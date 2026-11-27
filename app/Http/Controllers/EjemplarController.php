@@ -20,7 +20,7 @@ class EjemplarController extends Controller
     // Muestra el formulario para crear un ejemplar nuevo/a
     // Cargando los modulos
     public function create() {
-        $libro = Libro::all();
+        $ejemplar = Ejemplar::all();
 
         return view('ejemplar.create', compact('libro'));
     }
